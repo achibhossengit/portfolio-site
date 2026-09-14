@@ -62,6 +62,7 @@ const Workstation = () => (
             items={[
               { label: "Processor", value: "Intel Core i3" },
               { label: "RAM", value: "4 GB" },
+              { label: "Storage", value: "256 GB NVMe SSD + 1 TB hard drive" },
               { label: "OS", value: "Linux Mint" },
             ]}
           />
